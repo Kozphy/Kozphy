@@ -4,7 +4,7 @@
 
 I build checkable financial analysis and technology-risk evidence: cases you can re-perform, control workpapers, and Python workflows with explicit exceptions.
 
-Focus: associate-level Technology Risk / Risk Advisory and Financial Analysis support — remote and international scopes welcome. Portfolio brand is Zixsa; legal identity stays with HR when required.
+Focus: associate-level Technology Risk / Risk Advisory and Financial Analysis support — remote and international scopes welcome (based in Taichung, Taiwan; open to UK relocation — UK Skilled Worker sponsorship required). Portfolio brand is Zixsa; legal identity stays with HR when required.
 
 ## Start here: one case in three minutes
 
@@ -53,18 +53,22 @@ pytest -q
 
 Live walkthrough: [kozphy.github.io/case.html](https://kozphy.github.io/case.html) · Workpaper: [WP-FIN-001](https://kozphy.github.io/workpaper.html) · Résumé: [resume](https://kozphy.github.io/resume.html)
 
-## Supporting work: finance-focused AI evaluation
+## Supporting public work: controls, audit trails & AI risk evidence
 
-[EvalForge](https://github.com/Kozphy/EvalForge) explores how to detect incorrect financial AI outputs using deterministic checks, error categories, regression comparisons, and policy gates.
+| Repository | Focus | Key Controls & Evidence |
+| --- | --- | --- |
+| [financial-data-automation](https://github.com/Kozphy/financial-data-automation) | Financial data validation, cleaning & monthly reporting (Python, pandas, Excel, pytest) | Schema validation, deterministic quality checks, bad-row quarantine with `reject_reason` (no silent data loss), and append-only audit trail |
+| [ai-risk-investigator](https://github.com/Kozphy/ai-risk-investigator) | Evidence-backed contract, policy & audit review (FastAPI, Next.js, PostgreSQL/pgvector) | RAG across SOX, ISO 27001, COSO, GDPR, AI Act & SOPs; page-level supporting text citations; RBAC + audit logs; deterministic mock LLM demo mode; PDF/DOCX report export |
+| [ci-failure-orchestrator](https://github.com/Kozphy/ci-failure-orchestrator) | Policy-gated CI failure diagnosis & repair verification (Python) | Disposable git worktree verification, deterministic rejection of weakened/skipped tests, and 19 policy rules (default escalate; opens draft PRs only, never auto-merges) |
 
-[Read the evaluation report](https://github.com/Kozphy/EvalForge) · [Inspect the evidence limits](https://kozphy.github.io/)
+Explore the full portfolio overview and evidence limits at [kozphy.github.io](https://kozphy.github.io/).
 
-The published benchmark uses self-authored synthetic data and offline candidate responses with planted errors. Its results demonstrate the evaluation workflow; they do not establish live-model performance.
+*Scope note: `financial-data-automation` runs on synthetic sample data, and `ai-risk-investigator` ships a deterministic mock LLM mode for reproducible offline demos; neither makes live-production or external benchmark claims.*
 
 ## Where this work fits
 
-- Technology Risk / Risk Advisory associate scopes (controls, testing, exceptions)
-- Financial analysis, CSV reconciliation, and repeatable reporting
-- Finance-focused AI evaluation and QA with explicit non-claims
+- Technology Risk / IT Audit / Risk Advisory associate scopes (controls, testing, exceptions, audit trails)
+- Financial & Data Analysis, CSV/Excel reconciliation, and repeatable financial reporting
+- Finance-focused AI risk review and deterministic QA with explicit non-claims
 
 For a project discussion, a useful starting brief is: **sample inputs, required output, acceptance checks, and deadline**.
