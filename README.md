@@ -51,7 +51,7 @@ pytest -q
 
 **Scope:** A single-year educational case with illustrative valuation assumptions. The cash-flow proxy is not a full unlevered cash-flow model. The memo’s “Watch” stance is human-written; the tests verify arithmetic and table integrity, not investment advice.
 
-Live walkthrough: [kozphy.github.io/case.html](https://kozphy.github.io/case.html) · Workpaper: [WP-FIN-001](https://kozphy.github.io/workpaper.html) · Résumé: [resume](https://kozphy.github.io/resume.html)
+Live walkthrough: [kozphy.github.io/career/case.html](https://kozphy.github.io/career/case.html) · Workpaper: [WP-FIN-001](https://kozphy.github.io/workpaper.html) · Résumé: [resume](https://kozphy.github.io/career/resume.html)
 
 ## Supporting public work: controls, audit trails & AI risk evidence
 
@@ -61,7 +61,7 @@ Live walkthrough: [kozphy.github.io/case.html](https://kozphy.github.io/case.htm
 | [ai-risk-investigator](https://github.com/Kozphy/ai-risk-investigator) | Evidence-backed contract, policy & audit review (FastAPI, Next.js, PostgreSQL/pgvector) | RAG across SOX, ISO 27001, COSO, GDPR, AI Act & SOPs; page-level supporting text citations; RBAC + audit logs; deterministic mock LLM demo mode; PDF/DOCX report export |
 | [ci-failure-orchestrator](https://github.com/Kozphy/ci-failure-orchestrator) | Policy-gated CI failure diagnosis & repair verification (Python) | Disposable git worktree verification, deterministic rejection of weakened/skipped tests, and 19 policy rules (default escalate; opens draft PRs only, never auto-merges) |
 
-Explore the full portfolio overview and evidence limits at [kozphy.github.io](https://kozphy.github.io/).
+Explore the full portfolio overview and evidence limits at [kozphy.github.io/career/](https://kozphy.github.io/career/).
 
 *Scope note: `financial-data-automation` runs on synthetic sample data, and `ai-risk-investigator` ships a deterministic mock LLM mode for reproducible offline demos; neither makes live-production or external benchmark claims.*
 
